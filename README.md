@@ -6,7 +6,7 @@ skyblock mod for saving/removing macroers and tracking their presence in your lo
 - **/mt** *(or /macrotracker)*:
 	- /mt add \<name\> \<comment\> - adds a macroer to your list/updates the comment if the macroer is already in the list.
 	- /mt remove \<name\> - removes a macroer from your list.
-	- /mt list - view the list of macroers.
+	- /mt list - view the list of macroers in pages.
 
 ## changes to make
 1. change the player highlighting in the world;
