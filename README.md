@@ -10,6 +10,6 @@ skyblock mod for saving/removing macroers and tracking their presence in your lo
 
 ## changes to make
 1. change the player highlighting in the world;
-2. tab/chat highlighting (possibly something like "⚠ username")
+2. tab/chat highlighting (possibly something like "⚠ username");
 3. allow fetching from a list of macroers defined by me, without overwriting the ones that are already saved in the config;
 4. possible GUI overhaul if I feel like it's necessary;
