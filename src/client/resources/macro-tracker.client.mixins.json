@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "com.astra777.macrotracker.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"EntityFlagInvoker"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	},
+	"mixins": [
+		"EntityGlowingMixin"
+	]
+}

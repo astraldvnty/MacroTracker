@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "macro-tracker",
+	"version": "${version}",
+	"name": "Macro Tracker",
+	"description": "Simple mod to keep track of macroers!",
+	"authors": [
+		"astra777"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/macro-tracker/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.astra777.macrotracker.MacroTracker"
+		],
+		"client": [
+			"com.astra777.macrotracker.client.MacroTrackerClient"
+		]
+	},
+	"mixins": [
+		"macro-tracker.mixins.json",
+		{
+			"config": "macro-tracker.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
